@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BRGR NOIR — Gourmet Burgers</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Barlow+Condensed:wght@300;400;600;700&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">BRGR<span>NOIR</span></div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#signature">Signature</a></li>
+      <li><a href="#sides">Sides</a></li>
+      <li><a href="#beverages">Beverages</a></li>
+      <li><a href="#story">Our Story</a></li>
+    </ul>
+    <a href="#signature" class="nav-cta">Order Now</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#hero" class="close-menu">Home</a></li>
+      <li><a href="#signature" class="close-menu">Signature</a></li>
+      <li><a href="#sides" class="close-menu">Sides</a></li>
+      <li><a href="#beverages" class="close-menu">Beverages</a></li>
+      <li><a href="#story" class="close-menu">Our Story</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1600&q=80" alt="Hero Burger" class="hero-img" />
+      <div class="hero-overlay"></div>
+      <div class="hero-grain"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Est. 2024 — Crafted for the Discerning</p>
+      <h1 class="hero-title">Where Fine<br /><em>Dining</em> Meets<br />The Burger</h1>
+      <p class="hero-sub">Handcrafted gourmet burgers made with premium cuts, artisan brioche, and flavors that cross every border.</p>
+      <div class="hero-actions">
+        <a href="#signature" class="btn-primary">Explore the Menu</a>
+        <a href="#story" class="btn-ghost">Our Philosophy</a>
+      </div>
+    </div>
+    <div class="hero-badge">
+      <div class="badge-ring">
+        <span>Award Winning · Gourmet Burgers · Since 2024 ·</span>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE STRIP -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Signature Crafted</span><span class="dot">◆</span>
+      <span>Premium Angus Beef</span><span class="dot">◆</span>
+      <span>Artisan Brioche</span><span class="dot">◆</span>
+      <span>World-Class Flavors</span><span class="dot">◆</span>
+      <span>Gourmet Experience</span><span class="dot">◆</span>
+      <span>Fresh Daily</span><span class="dot">◆</span>
+      <span>Signature Crafted</span><span class="dot">◆</span>
+      <span>Premium Angus Beef</span><span class="dot">◆</span>
+      <span>Artisan Brioche</span><span class="dot">◆</span>
+      <span>World-Class Flavors</span><span class="dot">◆</span>
+      <span>Gourmet Experience</span><span class="dot">◆</span>
+      <span>Fresh Daily</span><span class="dot">◆</span>
+    </div>
+  </div>
+
+  <!-- SIGNATURE BURGERS -->
+  <section id="signature" class="menu-section">
+    <div class="section-header">
+      <span class="section-label">Our Finest</span>
+      <h2 class="section-title">Signature <em>Burgers</em></h2>
+      <p class="section-desc">Each burger is a masterpiece — hand-formed patties, premium toppings, and sauces crafted in-house.</p>
+    </div>
+
+    <div class="burgers-grid">
+
+      <div class="burger-card featured">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=800&q=80" alt="The Noir Classic" loading="lazy" />
+          <div class="card-overlay">
+            <button class="quick-add">+ Add to Order</button>
+          </div>
+          <span class="card-badge">Chef's Choice</span>
+        </div>
+        <div class="card-body">
+          <div class="card-top">
+            <h3>The Noir Classic</h3>
+            <span class="price">$18.90</span>
+          </div>
+          <p>Double Angus patty, aged cheddar, caramelized onions, truffle aioli, brioche bun.</p>
+          <div class="card-tags"><span>Bestseller</span><span>Truffle</span></div>
+        </div>
+      </div>
+
+      <div class="burger-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=800&q=80" alt="Tokyo Drift" loading="lazy" />
+          <div class="card-overlay">
+            <button class="quick-add">+ Add to Order</button>
+          </div>
+          <span class="card-badge">Fan Favorite</span>
+        </div>
+        <div class="card-body">
+          <div class="card-top">
+            <h3>Tokyo Drift</h3>
+            <span class="price">$21.50</span>
+          </div>
+          <p>Wagyu beef patty, miso glaze, pickled daikon, sriracha mayo, sesame brioche.</p>
+          <div class="card-tags"><span>Wagyu</span><span>Umami</span></div>
+        </div>
+      </div>
+
+      <div class="burger-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=800&q=80" alt="Smoky Texan" loading="lazy" />
+          <div class="card-overlay">
+            <button class="quick-add">+ Add to Order</button>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-top">
+            <h3>Smoky Texan</h3>
+            <span class="price">$19.90</span>
+          </div>
+          <p>Smoked brisket patty, bourbon BBQ, crispy onion rings, jalapeño, cornbread bun.</p>
+          <div class="card-tags"><span>Smoky</span><span>Spicy</span></div>
+        </div>
+      </div>
+
+      <div class="burger-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=800&q=80" alt="Mediterranean Queen" loading="lazy" />
+          <div class="card-overlay">
+            <button class="quick-add">+ Add to Order</button>
+          </div>
+          <span class="card-badge">New</span>
+        </div>
+        <div class="card-body">
+          <div class="card-top">
+            <h3>Mediterranean Queen</h3>
+            <span class="price">$20.50</span>
+          </div>
+          <p>Lamb patty, harissa, feta crumble, tzatziki, roasted red peppers, pita-brioche hybrid.</p>
+          <div class="card-tags"><span>Lamb</span><span>Feta</span></div>
+        </div>
+      </div>
+
+      <div class="burger-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=800&q=80" alt="The Vegan Icon" loading="lazy" />
+          <div class="card-overlay">
+            <button class="quick-add">+ Add to Order</button>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-top">
+            <h3>The Vegan Icon</h3>
+            <span class="price">$17.50</span>
+          </div>
+          <p>Black bean & beetroot patty, cashew cheese, avocado, charred corn salsa, seeded bun.</p>
+          <div class="card-tags"><span>Vegan</span><span>Plant-Based</span></div>
+        </div>
+      </div>
+
+      <div class="burger-card">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1621170707041-6d3a8dbba9c7?w=800&q=80" alt="Black Truffle Royale" loading="lazy" />
+          <div class="card-overlay">
+            <button class="quick-add">+ Add to Order</button>
+          </div>
+          <span class="card-badge">Premium</span>
+        </div>
+        <div class="card-body">
+          <div class="card-top">
+            <h3>Black Truffle Royale</h3>
+            <span class="price">$28.00</span>
+          </div>
+          <p>A5 Wagyu patty, black truffle shavings, gold leaf, foie gras mousse, toasted gold brioche.</p>
+          <div class="card-tags"><span>Luxury</span><span>Wagyu</span><span>Truffle</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DIVIDER FEATURE -->
+  <div class="feature-banner">
+    <div class="feature-banner-bg">
+      <img src="https://images.unsplash.com/photo-1582196016295-f8c8bd4b3a99?w=1600&q=80" alt="Kitchen" />
+      <div class="banner-overlay"></div>
+    </div>
+    <div class="feature-banner-content">
+      <span>The Craft</span>
+      <h2>"We don't make fast food.<br />We make <em>great</em> food fast."</h2>
+      <p>Every patty is hand-pressed. Every sauce is made from scratch. Every bun is baked each morning.</p>
+    </div>
+  </div>
+
+  <!-- SIDES -->
+  <section id="sides" class="menu-section alt-bg">
+    <div class="section-header">
+      <span class="section-label">On the Side</span>
+      <h2 class="section-title">Sides & <em>Starters</em></h2>
+      <p class="section-desc">Perfectly crafted companions to your burger — because the sides matter too.</p>
+    </div>
+
+    <div class="sides-grid">
+
+      <div class="side-card">
+        <div class="side-img-wrap">
+          <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&q=80" alt="Truffle Fries" loading="lazy" />
+        </div>
+        <div class="side-body">
+          <div class="side-top">
+            <h3>Truffle Fries</h3>
+            <span class="price">$8.50</span>
+          </div>
+          <p>Hand-cut fries, black truffle oil, parmesan snow, fresh chives.</p>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <div class="side-img-wrap">
+          <img src="https://images.unsplash.com/photo-1630431341973-02e1b662ec35?w=600&q=80" alt="Onion Rings" loading="lazy" />
+        </div>
+        <div class="side-body">
+          <div class="side-top">
+            <h3>Crispy Onion Rings</h3>
+            <span class="price">$7.00</span>
+          </div>
+          <p>Beer-battered Vidalia onion rings, chipotle dipping sauce.</p>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <div class="side-img-wrap">
+          <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=600&q=80" alt="Coleslaw" loading="lazy" />
+        </div>
+        <div class="side-body">
+          <div class="side-top">
+            <h3>Noir Slaw</h3>
+            <span class="price">$6.00</span>
+          </div>
+          <p>Purple cabbage, green apple, toasted sesame, yuzu-miso dressing.</p>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <div class="side-img-wrap">
+          <img src="https://images.unsplash.com/photo-1548340748-6d2b7d7da280?w=600&q=80" alt="Mac & Cheese" loading="lazy" />
+        </div>
+        <div class="side-body">
+          <div class="side-top">
+            <h3>Smoked Mac & Cheese</h3>
+            <span class="price">$9.00</span>
+          </div>
+          <p>Cavatappi pasta, four-cheese blend, smoked paprika breadcrumb crust.</p>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <div class="side-img-wrap">
+          <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=600&q=80" alt="Sweet Potato Fries" loading="lazy" />
+        </div>
+        <div class="side-body">
+          <div class="side-top">
+            <h3>Sweet Potato Fries</h3>
+            <span class="price">$7.50</span>
+          </div>
+          <p>Crispy sweet potato, rosemary salt, honey-sriracha dip.</p>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <div class="side-img-wrap">
+          <img src="https://images.unsplash.com/photo-1613987549117-13c4781b7490?w=600&q=80" alt="Chicken Wings" loading="lazy" />
+        </div>
+        <div class="side-body">
+          <div class="side-top">
+            <h3>Noir Wings</h3>
+            <span class="price">$12.00</span>
+          </div>
+          <p>Crispy chicken wings, black garlic glaze, sesame, green onion.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BEVERAGES -->
+  <section id="beverages" class="menu-section">
+    <div class="section-header">
+      <span class="section-label">Quench & Refresh</span>
+      <h2 class="section-title">Craft <em>Beverages</em></h2>
+      <p class="section-desc">From hand-crafted shakes to sparkling sodas — drinks designed to complement every bite.</p>
+    </div>
+
+    <div class="bev-grid">
+
+      <div class="bev-card">
+        <div class="bev-img-wrap">
+          <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&q=80" alt="Milkshake" loading="lazy" />
+        </div>
+        <div class="bev-body">
+          <h3>Noir Shake</h3>
+          <p>Activated charcoal vanilla shake, whipped cream, dark chocolate drizzle.</p>
+          <span class="price">$9.00</span>
+        </div>
+      </div>
+
+      <div class="bev-card">
+        <div class="bev-img-wrap">
+          <img src="https://images.unsplash.com/photo-1638176066959-a44038ac51c5?w=600&q=80" alt="Lemonade" loading="lazy" />
+        </div>
+        <div class="bev-body">
+          <h3>Smoked Citrus Lemonade</h3>
+          <p>Freshly squeezed lemon, smoked rosemary syrup, sparkling water, fresh thyme.</p>
+          <span class="price">$7.00</span>
+        </div>
+      </div>
+
+      <div class="bev-card">
+        <div class="bev-img-wrap">
+          <img src="https://images.unsplash.com/photo-1546173159-315724a31696?w=600&q=80" alt="Craft Soda" loading="lazy" />
+        </div>
+        <div class="bev-body">
+          <h3>Craft House Soda</h3>
+          <p>Rotating seasonal flavors — hibiscus, yuzu, ginger, or blood orange.</p>
+          <span class="price">$6.00</span>
+        </div>
+      </div>
+
+      <div class="bev-card">
+        <div class="bev-img-wrap">
+          <img src="https://images.unsplash.com/photo-1554866585-cd94860890b7?w=600&q=80" alt="Iced Coffee" loading="lazy" />
+        </div>
+        <div class="bev-body">
+          <h3>Cold Brew Float</h3>
+          <p>Nitro cold brew, vanilla bean ice cream, salted caramel foam.</p>
+          <span class="price">$8.50</span>
+        </div>
+      </div>
+
+      <div class="bev-card">
+        <div class="bev-img-wrap">
+          <img src="https://images.unsplash.com/photo-1625938144804-e41af3c37fe1?w=600&q=80" alt="Berry Smoothie" loading="lazy" />
+        </div>
+        <div class="bev-body">
+          <h3>Wildberry Freeze</h3>
+          <p>Blended mixed berries, açaí, coconut cream, honey — served ice cold.</p>
+          <span class="price">$8.00</span>
+        </div>
+      </div>
+
+      <div class="bev-card">
+        <div class="bev-img-wrap">
+          <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=600&q=80" alt="Cocktail" loading="lazy" />
+        </div>
+        <div class="bev-body">
+          <h3>Smoky Mule (NA)</h3>
+          <p>Ginger beer, lime, smoked jalapeño bitters, cucumber — zero proof.</p>
+          <span class="price">$7.50</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- OUR STORY -->
+  <section id="story" class="story-section">
+    <div class="story-img-col">
+      <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=900&q=80" alt="Chef" />
+      <div class="story-img-accent"></div>
+    </div>
+    <div class="story-text-col">
+      <span class="section-label">Our Philosophy</span>
+      <h2>Born from <em>Obsession.</em><br />Served with Pride.</h2>
+      <p>BRGR NOIR was born from a simple frustration: the world's greatest ingredient combinations were locked inside white-tablecloth kitchens — inaccessible, intimidating, and far too expensive.</p>
+      <p>We set out to change that. By sourcing premium cuts from local farms, partnering with artisan bakers, and hiring chefs trained in Michelin-starred kitchens — we brought luxury to the streets.</p>
+      <div class="story-stats">
+        <div class="stat">
+          <span class="stat-num">12+</span>
+          <span class="stat-label">Countries Served</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">98%</span>
+          <span class="stat-label">Fresh Ingredients</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">5★</span>
+          <span class="stat-label">Avg. Rating</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">BRGR<span>NOIR</span></div>
+        <p>Premium gourmet burgers for the world's most discerning palates. Every bite tells a story.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="TikTok">TK</a>
+          <a href="#" aria-label="Twitter">TW</a>
+          <a href="#" aria-label="Facebook">FB</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="#signature">Signature Burgers</a></li>
+          <li><a href="#sides">Sides & Starters</a></li>
+          <li><a href="#beverages">Beverages</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Franchising</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="#">hello@brgrnoir.com</a></li>
+          <li><a href="#">Find a Location</a></li>
+          <li><a href="#">Catering & Events</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 BRGR NOIR. All rights reserved.</span>
+      <span>Privacy Policy · Terms of Service</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
